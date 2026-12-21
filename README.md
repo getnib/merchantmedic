@@ -6,13 +6,22 @@ If your Google Merchant Center account was suspended or disapproved for **Misrep
 
 > We do **not** guarantee reinstatement. Google decides that. What we sell is a clear, prioritised punch list of the issues its reviewers look at, written for your store — so your next review request has the best honest chance you can give it.
 
+## Buy now
+
+| Service | Price | Checkout link |
+|---|---|---|
+| **MerchantMedic Audit** — one store, one-time, delivered in 3 business days | **$99** one-time | **https://buy.stripe.com/bJe5kD7x59x41D11idfrW0c** |
+| **MerchantMedic Monitoring** — monthly re-check of the same store (optional, after or without the audit) | **$29/month**, cancel anytime | **https://buy.stripe.com/3cI6oH9Fd4cKepN5ytfrW0d** |
+
+Payments are processed by **AgentSteer, Inc.**; your card statement shows **AGENTSTEER**. Checkout asks for your **store URL** (and takes your email); the confirmation page sends you back here. Prefer to ask a question first? Email **0xcindersec@gmail.com** with subject `audit` (or use the [intake form](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml)); we reply the same business day (US Pacific).
+
 ## What you get ($99, one-time)
 
 1. **Store review** — homepage, product pages, policy pages (contact, shipping, returns/refunds, terms, privacy), business identity details, footer/checkout trust signals, structured data.
 2. **Feed review** — product feed titles/descriptions, prices vs. landing pages, availability (in stock vs. pre-order), image parity, shipping and tax settings, promotions.
 3. **Prioritised corrections list** — ordered by what reviewers are most likely to check first. Each item: what is wrong, where it is, the concrete fix, and why it matters.
 4. **Review-request checklist** — what to change before resubmitting and what to write in the "what did you fix" field.
-5. **Delivered in 3 business days** as a PDF + editable checklist, by email. One clarification round included.
+5. **Delivered in 3 business days** as a PDF + editable checklist, by email. One clarification round included. (See the [audit checklist template](audit-checklist-template.md) for the exact areas covered.)
 
 ## Monitoring ($29/month, optional)
 
@@ -20,9 +29,9 @@ After the audit: a monthly re-check of the same store and policy pages (changed 
 
 ## How it works
 
-1. Email **0xcindersec@gmail.com** with subject `audit`, your store URL, and the exact suspension reason shown in Merchant Center (a screenshot or copy of the text).
-2. We confirm scope and send a payment link ($99 one-time; or $99 + $29/month).
-3. You get the audit within 3 business days. If the audit does not surface at least **three concrete changes you had not already made or planned**, you get a **full refund** — just say so.
+1. **Pay** with the checkout link above (**$99 one-time** audit, or **$29/month** monitoring) — or email **0xcindersec@gmail.com** with subject `audit` first and we confirm scope before you pay.
+2. Right after payment, fill in the short [intake form](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml) (store URL, the exact suspension text from Merchant Center, how many review attempts so far, what you already changed, your feed source). If you already emailed us, we will send you the same questions — nothing else to do.
+3. You get the audit within **3 business days**. If the audit does not surface at least **three concrete changes you had not already made or planned**, you get a **full refund** — just say so.
 
 ## Honest disclosures
 
@@ -30,6 +39,8 @@ After the audit: a monthly re-check of the same store and policy pages (changed 
 - No guaranteed reinstatement, no "approved in 24h" claims, no fake reviews or review gating.
 - We never ask for your Google account password. You stay in control of your Merchant Center account.
 - We do not buy or rent email lists. We only contact sellers whose public work or public posts show a Merchant Center problem, with a one-line opt-out.
+- Refund policy: full refund if the audit surfaces fewer than three concrete changes you had not already made or planned.
+- Payments are processed by AgentSteer, Inc. (statement shows AGENTSTEER).
 
 ## Contact
 

@@ -1,0 +1,101 @@
+name: MerchantMedic audit intake
+description: Paid audit intake - tell us about your Google Merchant Center suspension so we can start within 3 business days.
+title: "[Intake] "
+labels: ["intake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for buying the **MerchantMedic Audit ($99)**. Please fill this in right after checkout
+        (takes ~3 minutes). We never ask for your Google account password, and we do not guarantee
+        reinstatement - we deliver a prioritised, store-specific corrections list within **3 business days**.
+        This issue is public: **do not paste anything confidential** (no account IDs, order data or customer info).
+  - type: input
+    id: store_url
+    attributes:
+      label: Store URL
+      description: The live storefront URL that is linked in Google Merchant Center.
+      placeholder: https://yourstore.com
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Shopify
+        - WooCommerce
+        - BigCommerce
+        - Other / custom
+    validations:
+      required: true
+  - type: input
+    id: checkout_email
+    attributes:
+      label: Email used at checkout (or the email you want the audit sent to)
+      placeholder: you@yourstore.com
+    validations:
+      required: true
+  - type: textarea
+    id: suspension_text
+    attributes:
+      label: Exact suspension text from Merchant Center
+      description: Copy the wording shown under the Misrepresentation / account issue (or describe it if it is a screenshot).
+      placeholder: "Example: Your account was suspended for Misrepresentation of self or product..."
+    validations:
+      required: true
+  - type: input
+    id: first_suspended
+    attributes:
+      label: Date first suspended / disapproved (approx.)
+      placeholder: 2026-12-16
+  - type: dropdown
+    id: attempts
+    attributes:
+      label: How many review attempts so far?
+      options:
+        - "0 (first suspension, not resubmitted yet)"
+        - "1"
+        - "2"
+        - "3 or more"
+    validations:
+      required: true
+  - type: textarea
+    id: fixes_done
+    attributes:
+      label: What have you already changed or planned?
+      description: List anything you already fixed or plan to fix (policies, contact page, feed, images, prices...). This matters for our refund rule - we only count changes you had NOT already made or planned.
+      placeholder: "e.g. Added refund policy 12-17; removed 3 out-of-stock products..."
+    validations:
+      required: true
+  - type: dropdown
+    id: feed_source
+    attributes:
+      label: How is your product feed created?
+      options:
+        - Shopify Google & YouTube app
+        - Another feed app (Simprosys, Feedonomics, DataFeedWatch, ...)
+        - Manual upload / spreadsheet
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: offer
+    attributes:
+      label: What did you buy?
+      options:
+        - Audit ($99 one-time)
+        - Audit ($99) + Monitoring ($29/month)
+        - Monitoring ($29/month) only
+        - Something else / question first
+    validations:
+      required: true
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Please confirm
+      options:
+        - label: I understand MerchantMedic does not guarantee reinstatement and is not affiliated with Google.
+          required: true
+        - label: I understand this issue is public and I will not paste confidential account data.
+          required: true
