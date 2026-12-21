@@ -15,13 +15,15 @@ If your Google Merchant Center account was suspended or disapproved for **Misrep
 
 Payments are processed by **AgentSteer, Inc.**; your card statement shows **AGENTSTEER**. Checkout asks for your **store URL** (and takes your email); the confirmation page sends you back here. Prefer to ask a question first? Email **0xcindersec@gmail.com** with subject `audit` (or use the [intake form](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml)); we reply the same business day (US Pacific).
 
+- **Worked example (anonymised):** [sample-audit-worked-example.md](sample-audit-worked-example.md) — a real one-pass audit on a one-person ceramics studio's storefront, showing the format, the priority levels and the level of detail you get for $99.
+
 ## What you get ($99, one-time)
 
 1. **Store review** — homepage, product pages, policy pages (contact, shipping, returns/refunds, terms, privacy), business identity details, footer/checkout trust signals, structured data.
 2. **Feed review** — product feed titles/descriptions, prices vs. landing pages, availability (in stock vs. pre-order), image parity, shipping and tax settings, promotions.
 3. **Prioritised corrections list** — ordered by what reviewers are most likely to check first. Each item: what is wrong, where it is, the concrete fix, and why it matters.
 4. **Review-request checklist** — what to change before resubmitting and what to write in the "what did you fix" field.
-5. **Delivered in 3 business days** as a PDF + editable checklist, by email. One clarification round included. (See the [audit checklist template](audit-checklist-template.md) for the exact areas covered.)
+5. **Delivered in 3 business days** as a PDF + editable checklist, by email. One clarification round included. (See the [audit checklist template](audit-checklist-template.md) for the exact areas covered, and the [worked example](sample-audit-worked-example.md) for what a finished audit looks like.)
 
 ## Monitoring ($29/month, optional)
 
