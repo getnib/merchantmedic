@@ -47,6 +47,10 @@ After the audit: a monthly re-check of the same store and policy pages (changed 
 2. Email **0xcindersec@gmail.com** (subject `audit`) with your store URL and the exact suspension text from Merchant Center — how many review attempts so far, what you already changed, your feed source. **Email is the main intake: please do not post suspension details publicly** (an old public issue form exists in this repo but email is private and faster).
 3. You get the audit within **3 business days**. If the audit does not surface at least **three concrete changes you had not already made or planned**, you get a **full refund** — just say so.
 
+## Proof of Merchant Center diagnosis work (unpaid)
+
+- **mage-os/module-shopping-feed#43** (https://github.com/mage-os/module-shopping-feed/issues/43) — we posted the Merchant Center-side diagnosis on 2026-12-22: configurable children are submitted to the feed as `out_of_stock` while the product page shows them purchasable, which becomes an item-level "Mismatched value (availability)" warning in Google Merchant Center because CLI feed generation uses frontend stock checks while cron does not. The issue was closed as completed the same day via commit `2daa868b` (PR #50, maintainer-authored), which runs command-line feed generation in the crontab area. **Unpaid** — no client fee, no engagement, no report sold; it is open-source work showing how we diagnose a Merchant Center problem from the feed side.
+
 ## Honest disclosures
 
 - Not affiliated with Google, Shopify, or WooCommerce.
