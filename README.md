@@ -17,6 +17,16 @@ Payments are processed by **AgentSteer, Inc.**; your card statement shows **AGEN
 
 - **Worked example (anonymised):** [sample-audit-worked-example.md](sample-audit-worked-example.md) — a real one-pass audit on a one-person ceramics studio's storefront, showing the format, the priority levels and the level of detail you get for $99.
 
+## Not ready to buy? Free 3-point mini-check
+
+Send an email to **0xcindersec@gmail.com** with subject `mini-check` and your store URL (or open an [intake issue](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml) titled "mini-check"). Within one business day you get, free and with no obligation:
+
+1. **Three things I would check first** on your store for a Google Merchant Center **Misrepresentation** review — named page/element, what a reviewer sees there, and the fix.
+2. **A one-line read on your suspension wording** — whether it looks like a site/identity gap, a feed-vs-landing-page parity gap, or a catalogue-level policy hold.
+3. **The full checklist** we use for every $99 audit ([audit-checklist-template.md](audit-checklist-template.md)) so you can run the rest yourself.
+
+No card, no signup, no reinstatement guarantee (Google decides that; we are not affiliated with Google). If you then want the full prioritised audit it is **$99** below.
+
 ## What you get ($99, one-time)
 
 1. **Store review** — homepage, product pages, policy pages (contact, shipping, returns/refunds, terms, privacy), business identity details, footer/checkout trust signals, structured data.
