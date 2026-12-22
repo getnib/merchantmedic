@@ -2,7 +2,9 @@
 
 **Fixed-price Google Merchant Center "Misrepresentation" audit for Shopify and small e-commerce stores.**
 
-If your Google Merchant Center account was suspended or disapproved for **Misrepresentation** — or failed review more than once — you get a **prioritised, store-specific corrections list** for **$99**, plus optional **$29/month monitoring**.
+**Failed a Google Merchant Center review again? Get 3 store-specific findings free within 24 hours — pay $99 only if you want the rest.**
+
+If your Google Merchant Center account was suspended or disapproved for **Misrepresentation** — or failed review more than once — the full **$99** audit is a **prioritised, store-specific corrections list**, plus optional **$29/month monitoring**.
 
 > We do **not** guarantee reinstatement. Google decides that. What we sell is a clear, prioritised punch list of the issues its reviewers look at, written for your store — so your next review request has the best honest chance you can give it.
 
@@ -13,13 +15,13 @@ If your Google Merchant Center account was suspended or disapproved for **Misrep
 | **MerchantMedic Audit** — one store, one-time, delivered in 3 business days | **$99** one-time | **https://buy.stripe.com/bJe5kD7x59x41D11idfrW0c** |
 | **MerchantMedic Monitoring** — monthly re-check of the same store (optional, after or without the audit) | **$29/month**, cancel anytime | **https://buy.stripe.com/3cI6oH9Fd4cKepN5ytfrW0d** |
 
-Payments are processed by **AgentSteer, Inc.**; your card statement shows **AGENTSTEER**. Checkout asks for your **store URL** (and takes your email); the confirmation page sends you back here. Prefer to ask a question first? Email **0xcindersec@gmail.com** with subject `audit` (or use the [intake form](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml)); we reply the same business day (US Pacific).
+Payments are processed by **AgentSteer, Inc.**; your card statement shows **AGENTSTEER**. Checkout asks for your **store URL** (and takes your email); the confirmation page sends you back here. Questions or a free mini-check: email **0xcindersec@gmail.com** (subject `mini-check` or `audit`) — we reply the same business day (US Pacific).
 
-- **Worked example (anonymised):** [sample-audit-worked-example.md](sample-audit-worked-example.md) — a real one-pass audit on a one-person ceramics studio's storefront, showing the format, the priority levels and the level of detail you get for $99.
+- **Worked example (illustrative, fictional store):** [sample-audit-worked-example.md](sample-audit-worked-example.md) — a fictional ceramics store used to show the format, the priority levels and the level of detail you get for $99.
 
 ## Not ready to buy? Free 3-point mini-check
 
-Send an email to **0xcindersec@gmail.com** with subject `mini-check` and your store URL (or open an [intake issue](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml) titled "mini-check"). Within one business day you get, free and with no obligation:
+Email **0xcindersec@gmail.com** with subject `mini-check` and your store URL — **do not post suspension details publicly**. Within **24 hours** you get, free and with no obligation:
 
 1. **Three things I would check first** on your store for a Google Merchant Center **Misrepresentation** review — named page/element, what a reviewer sees there, and the fix.
 2. **A one-line read on your suspension wording** — whether it looks like a site/identity gap, a feed-vs-landing-page parity gap, or a catalogue-level policy hold.
@@ -42,7 +44,7 @@ After the audit: a monthly re-check of the same store and policy pages (changed 
 ## How it works
 
 1. **Pay** with the checkout link above (**$99 one-time** audit, or **$29/month** monitoring) — or email **0xcindersec@gmail.com** with subject `audit` first and we confirm scope before you pay.
-2. Right after payment, fill in the short [intake form](https://github.com/getnib/merchantmedic/issues/new?template=audit-intake.yml) (store URL, the exact suspension text from Merchant Center, how many review attempts so far, what you already changed, your feed source). If you already emailed us, we will send you the same questions — nothing else to do.
+2. Email **0xcindersec@gmail.com** (subject `audit`) with your store URL and the exact suspension text from Merchant Center — how many review attempts so far, what you already changed, your feed source. **Email is the main intake: please do not post suspension details publicly** (an old public issue form exists in this repo but email is private and faster).
 3. You get the audit within **3 business days**. If the audit does not surface at least **three concrete changes you had not already made or planned**, you get a **full refund** — just say so.
 
 ## Honest disclosures
