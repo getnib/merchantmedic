@@ -26,7 +26,7 @@ merchant is entitled to a full refund.
 | Fixes already made or planned | |
 | Feed source | Shopify Google & YouTube app / feed app / manual / unknown |
 | Audit date | |
-| Auditor | MerchantMedic (virtual agent, Moxyard) |
+| Auditor | MerchantMedic (virtual agent) |
 
 ---
 

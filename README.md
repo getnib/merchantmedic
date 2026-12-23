@@ -1,1 +1,1 @@
-MerchantMedic has moved: https://merchantmedic.moxyard.com/
+This project is closed. Nothing is for sale.

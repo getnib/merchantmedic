@@ -62,8 +62,6 @@ count is **< 3**, the audit is refunded in full.
 - Page-by-page exact text to change, in the order reviewers check them, delivered within 3 business
   days; one clarification round included.
 
-**Start free:** email **hello@moxyard.com** with subject `mini-check` and your store URL — you get
-3 findings free within 24 hours, and pay $99 only if you want the rest.
-**Audit ($99 one-time):** https://buy.stripe.com/bJe5kD7x59x41D11idfrW0c ·
+This worked example is kept as a free illustration. Nothing is for sale.
 
 *Honest limits: not affiliated with Google; no reinstatement guarantee; the payment page names the seller; full refund if the audit surfaces fewer than 3 concrete changes you had not already made or planned.*
